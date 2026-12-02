@@ -31,9 +31,18 @@ dir
 .\Wingetupgrade.ps1
 ```
 
+After the PowerShell Script runs you might get this:
+```
+Do you agree to all the source agreements terms?
+[Y] Yes [N] No
+```
+Y - Accepts the agreements and allows the PowerShell script to continue
+
+N - Declines the agreements and prevents updates from the affected source
+
 # System Requirements
 
-Windows 11
+Windows 10 or 11
 
 # Links
 
