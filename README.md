@@ -33,6 +33,7 @@ dir
 
 # System Requirements
 
+Windows 11
 
 # Links
 
