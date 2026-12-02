@@ -31,6 +31,9 @@ dir
 .\Wingetupdate.ps1
 ```
 
+# System Requirements
+
+
 # Links
 
 Microsoft - https://learn.microsoft.com/en-us/windows/package-manager/winget/upgrade
