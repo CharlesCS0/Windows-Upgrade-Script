@@ -42,7 +42,7 @@ N - Declines the agreements and prevents updates from the affected source
 
 # System Requirements
 
-Windows 10 or 11
+- Windows 10 or 11
 
 # Links
 
