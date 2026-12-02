@@ -1,9 +1,9 @@
-# Windows-Update-Script
+# Windows-Upgrade-Script
 
 
 # About
 
-Windows Update Script is used to update apps on the Windows Operating System
+Windows upgrade Script is used to upgrade apps on the Windows Operating System
 
 
 # How to use
@@ -11,9 +11,9 @@ Windows Update Script is used to update apps on the Windows Operating System
 The .ps1 files uses the command:
 
 ```
-winget update --all
+winget upgrade --all
 ```
-Which you can copy and it will update all the software on your Windows device will be updated.
+Which you can copy and it will upgrade all the software on your Windows device will be upgraded.
 
 The purpose of the <kbd>.ps1</kbd> file is to automate this task so users will not need to open PowerShell and type the command.
 
@@ -28,7 +28,7 @@ cd "C:\path\to\your\folder"
 
 dir
 
-.\Wingetupdate.ps1
+.\Wingetupgrade.ps1
 ```
 
 # System Requirements
