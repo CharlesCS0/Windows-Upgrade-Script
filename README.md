@@ -40,9 +40,11 @@ Y - Accepts the agreements and allows the PowerShell script to continue
 
 N - Declines the agreements and prevents updates from the affected source
 
-# System Requirements
+# Test Platforms
 
 Windows 10 or 11
+
+**Note: this command has been tested on Linux and does not work.**
 
 # Links
 
