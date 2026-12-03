@@ -8,7 +8,7 @@ Windows Upgrade Script is used to upgrade apps on the Windows Operating System
 
 # How to use
 
-The .ps1 files uses the command:
+The <kbd>.ps1</kbd> files uses the command:
 
 ```
 winget upgrade --all
