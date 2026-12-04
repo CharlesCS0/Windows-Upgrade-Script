@@ -44,7 +44,7 @@ N - Declines the agreements and prevents updates from the affected source
 
 Windows 10 or 11
 
-**Note: this command has been tested on Linux and does not work.**
+**Note: this command has been tested on Linux Mint and does not work.**
 
 # Links
 
